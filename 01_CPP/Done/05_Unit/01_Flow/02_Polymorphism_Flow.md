@@ -38,7 +38,6 @@
 │   ├── Calling Overridden Functions Through Base Class Pointers
 │   ├── Dynamic Dispatch
 │   ├── Virtual Functions and Runtime Polymorphism
-│   └── Practical Examples
 │
 │
 ├── Pure Virtual Functions and Abstract Classes
@@ -49,7 +48,6 @@
 │   ├── Implementing Pure Virtual Functions in Derived Classes
 │   ├── Concrete Classes
 │   ├── Abstract Class vs Concrete Class
-│   └── Practical Examples
 │
 │
 ├── Virtual Destructors
@@ -58,7 +56,6 @@
 │   ├── Deleting Derived Objects Through Base Class Pointers
 │   ├── Problems Caused by Non-Virtual Base Class Destructors
 │   ├── Constructor and Destructor Execution Order
-│   └── Practical Examples of Virtual Destructors
 │
 │
 └── Self-Referential Classes
